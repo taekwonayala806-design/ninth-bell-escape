@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Ninth Bell — an escape room</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="room" width="1280" height="720" aria-label="The Ninth Bell escape room"></canvas>
+  <div id="hud">
+    <div id="brand"><span class="bell">◉</span> THE NINTH BELL <small>escape the clockmaker's study</small></div>
+    <div id="meta"><span id="clock">00:00</span><span id="locks">🔒 🔒 🔒</span>
+      <button id="hintBtn" type="button">Hint</button>
+      <button id="soundBtn" type="button">Sound on</button>
+      <button id="resetBtn" type="button">Restart</button></div>
+  </div>
+  <div id="message" role="status">The door has three locks. The room is keeping its secrets in plain sight.</div>
+  <div id="inventory" aria-label="Inventory"></div>
+  <div id="titleCard">
+    <div class="card">
+      <div class="kicker">A ONE-ROOM ESCAPE · EST. 1894</div>
+      <h1>The Ninth<br>Bell</h1>
+      <p>The clockmaker locked his study at the ninth bell and vanished.
+         Three locks hold the door — a key, three symbols, and a crystal handle.
+         Everything you need is already in the room, hidden in plain sight.</p>
+      <button id="startBtn" type="button">Begin searching →</button>
+      <div class="keys">Click to examine · click an item, then where to use it · H = hint</div>
+    </div>
+  </div>
+  <div id="winCard" hidden>
+    <div class="card">
+      <div class="kicker">THE NINTH BELL TOLLS</div>
+      <h1>You escaped.</h1>
+      <p id="winStats"></p>
+      <button id="againBtn" type="button">Play again</button>
+    </div>
+  </div>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
